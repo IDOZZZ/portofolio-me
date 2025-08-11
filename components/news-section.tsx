@@ -10,36 +10,36 @@ const newsItems = [
     subtitle: "Vercept! So excited to build what's next. 🚀",
     date: "Nov, 2024" 
   },
-  { 
-    image: "colorful abstract art", 
-    title: "MolMo won the Best Paper Honorable Mention", 
-    subtitle: "at CVPR 2025!",
-    date: "Jun, 2025" 
-  },
-  { 
-    image: "robotic characters", 
-    title: "ProcTHOR won the Outstanding Paper Award", 
-    subtitle: "at NeurIPS 2022!",
-    date: "Nov, 2022" 
-  },
-  { 
-    image: "3d objects and tools", 
-    title: "Excited to announce", 
-    subtitle: "Objaverse, a massive dataset of 3D objects with broad applications across AI.",
-    date: "Dec, 2022" 
-  },
-  { 
-    image: "forest path scene", 
-    title: "Thrilled to continue at UW for my Ph.D.", 
-    subtitle: "working with Ali Farhadi and at AI2.",
-    date: "Apr, 2023" 
-  },
-  { 
-    image: "research laboratory", 
-    title: "New research on multimodal AI", 
-    subtitle: "Published in Nature AI journal.",
-    date: "Mar, 2023" 
-  }
+  // { 
+  //   image: "colorful abstract art", 
+  //   title: "MolMo won the Best Paper Honorable Mention", 
+  //   subtitle: "at CVPR 2025!",
+  //   date: "Jun, 2025" 
+  // },
+  // { 
+  //   image: "robotic characters", 
+  //   title: "ProcTHOR won the Outstanding Paper Award", 
+  //   subtitle: "at NeurIPS 2022!",
+  //   date: "Nov, 2022" 
+  // },
+  // { 
+  //   image: "3d objects and tools", 
+  //   title: "Excited to announce", 
+  //   subtitle: "Objaverse, a massive dataset of 3D objects with broad applications across AI.",
+  //   date: "Dec, 2022" 
+  // },
+  // { 
+  //   image: "forest path scene", 
+  //   title: "Thrilled to continue at UW for my Ph.D.", 
+  //   subtitle: "working with Ali Farhadi and at AI2.",
+  //   date: "Apr, 2023" 
+  // },
+  // { 
+  //   image: "research laboratory", 
+  //   title: "New research on multimodal AI", 
+  //   subtitle: "Published in Nature AI journal.",
+  //   date: "Mar, 2023" 
+  // }
 ]
 
 export function NewsSection() {

@@ -5,12 +5,12 @@ const softwareProjects = [
   { name: "objaverse", description: "3D object dataset tools", stars: "856", language: "Python" },
   { name: "allenact", description: "Reinforcement learning framework", stars: "743", language: "Python" },
   { name: "prior", description: "Embodied AI toolkit", stars: "432", language: "Python" },
-  { name: "manipulathor", description: "Object manipulation simulator", stars: "298", language: "Python" },
-  { name: "robothor", description: "Robotic simulation environment", stars: "567", language: "Python" },
-  { name: "habitat-lab", description: "Embodied AI research platform", stars: "445", language: "Python" },
-  { name: "procthor", description: "Procedural environment generation", stars: "234", language: "Python" },
-  { name: "objathor", description: "Object-centric AI environments", stars: "189", language: "Python" },
-  { name: "ai2-ithor", description: "Interactive indoor environments", stars: "156", language: "Python" }
+  // { name: "manipulathor", description: "Object manipulation simulator", stars: "298", language: "Python" },
+  // { name: "robothor", description: "Robotic simulation environment", stars: "567", language: "Python" },
+  // { name: "habitat-lab", description: "Embodied AI research platform", stars: "445", language: "Python" },
+  // { name: "procthor", description: "Procedural environment generation", stars: "234", language: "Python" },
+  // { name: "objathor", description: "Object-centric AI environments", stars: "189", language: "Python" },
+  // { name: "ai2-ithor", description: "Interactive indoor environments", stars: "156", language: "Python" }
 ]
 
 export function SoftwareSection() {
